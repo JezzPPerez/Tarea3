@@ -4,15 +4,18 @@
 
 //console.log(emailTemplate);
 
-const id = 3
+//const id = 3
 ;
 //const {getUserById}= require('./js-fundation/03-callbacks');
-const {getUserById}= require('./js-fundation/04-arrow');
+//const {getUserById}= require('./js-fundation/04-arrow');
 
-getUserById(id,  (error,usuario) =>{
-if (error) {
-    throw new Error(error);
-}
+//getUserById(id,  (error,usuario) =>{
+//if (error) {
+    //throw new Error(error);
+//
 
-console.log (usuario);
-});
+//console.log (usuario);
+//});
+
+
+require ('./js-fundation/05-Factory');
